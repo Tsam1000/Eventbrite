@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+li{
+    @apply pr-3 hover:underline hover:text-blue-600;
+}
+
+.footer{
+    @apply hover:underline hover:text-blue-600;
+}
